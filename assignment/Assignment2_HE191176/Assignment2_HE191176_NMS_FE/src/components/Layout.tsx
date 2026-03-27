@@ -1,0 +1,23 @@
+import React from 'react';
+import { Outlet } from 'react-router-dom';
+import Header from './Header';
+import Sidebar from './Sidebar';
+
+import Footer from './Footer';
+
+const Layout: React.FC = () => {
+    return (
+        <div className="d-flex flex-column min-vh-100">
+            <Header />
+            <div className="d-flex flex-grow-1">
+                <Sidebar />
+                <main className="p-4 w-100 bg-light">
+                    <Outlet />
+                </main>
+            </div>
+            <Footer />
+        </div>
+    );
+};
+
+export default Layout;

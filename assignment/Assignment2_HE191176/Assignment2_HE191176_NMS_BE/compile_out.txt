@@ -1,0 +1,54 @@
+﻿[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------------< fptu.sba301:nms >---------------------------
+[INFO] Building nms 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ nms ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ nms ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 43 source files with javac [forked debug parameters release 21] to target\classes
+[INFO] -------------------------------------------------------------
+[WARNING] COMPILATION WARNING : 
+[INFO] -------------------------------------------------------------
+[WARNING] [options] --add-opens has no effect at compile time
+[INFO] 1 warning
+[INFO] -------------------------------------------------------------
+[INFO] -------------------------------------------------------------
+[ERROR] COMPILATION ERROR : 
+[INFO] -------------------------------------------------------------
+[ERROR] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe:objectFieldOffset has been called by lombok.permit.Permit
+WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+WARNING: sun.misc.Unsafe:objectFieldOffset will be removed in a future release
+D:\FPT\SBA301-SE1941-JV\assignment\HE191176_SE1941-JV_NMS\backend\src\main\java\fptu\sba301\nms\controller\AuthController.java:[51,22] error: cannot find symbol
+  symbol:   method setRole(account.ge[...]TAFF")
+  location: variable accountDTO of type AccountDTO
+[INFO] 1 error
+[INFO] -------------------------------------------------------------
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  6.368 s
+[INFO] Finished at: 2026-03-22T22:58:40+07:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.13.0:compile (default-compile) on project nms: Compilation failure
+[ERROR] WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+[ERROR] WARNING: sun.misc.Unsafe:objectFieldOffset has been called by lombok.permit.Permit
+[ERROR] WARNING: Please consider reporting this to the maintainers of class lombok.permit.Permit
+[ERROR] WARNING: sun.misc.Unsafe:objectFieldOffset will be removed in a future release
+[ERROR] D:\FPT\SBA301-SE1941-JV\assignment\HE191176_SE1941-JV_NMS\backend\src\main\java\fptu\sba301\nms\controller\AuthController.java:[51,22] error: cannot find symbol
+[ERROR]   symbol:   method setRole(account.ge[...]TAFF")
+[ERROR]   location: variable accountDTO of type AccountDTO
+[ERROR] 
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
